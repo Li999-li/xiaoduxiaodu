@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>网盘 — 小度</title>
+    <style>
+        :root {
+            --bg: #1a1a2e; --card: #16213e; --text: #e0e0e0;
+            --muted: #9ca3af; --green: #10b981; --green-hover: #059669;
+            --border: #2d2d44; --footer-text: #6b7280;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+            background: var(--bg); color: var(--text); min-height: 100vh;
+        }
+        .top-bar {
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 14px 32px; border-bottom: 1px solid var(--border);
+            flex-wrap: wrap; gap: 12px;
+        }
+        .top-bar .logo { font-size: 22px; font-weight: 700; color: var(--green); text-decoration: none; }
+        .top-bar .back { color: var(--muted); text-decoration: none; font-size: 14px; }
+        .top-bar .back:hover { color: var(--green); }
+        .container { max-width: 800px; margin: 0 auto; padding: 24px 16px; }
+        .storage-bar {
+            background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+            padding: 20px; margin-bottom: 20px;
+        }
+        .storage-bar .info { display: flex; justify-content: space-between; margin-bottom: 10px; font-size: 14px; }
+        .storage-bar .bar-bg {
+            height: 8px; background: var(--border); border-radius: 4px; overflow: hidden;
+        }
+        .storage-bar .bar-fill {
+            height: 100%; width: 35%; background: linear-gradient(90deg, var(--green), #34d399);
+            border-radius: 4px;
+        }
+        .file-table { width: 100%; border-collapse: collapse; }
+        .file-table th, .file-table td {
+            text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border); font-size: 14px;
+        }
+        .file-table th { color: var(--muted); font-weight: 600; font-size: 13px; }
+        .file-table tr:hover td { background: rgba(16,185,129,0.05); }
+        .file-table .file-icon { margin-right: 8px; }
+        .file-table .size { color: var(--muted); }
+        .file-table .btn-dl {
+            padding: 4px 12px; background: var(--green); color: #fff; border: none;
+            border-radius: 4px; cursor: pointer; font-size: 12px;
+        }
+        .file-table .btn-dl:hover { background: var(--green-hover); }
+        .upload-row { display: flex; gap: 10px; margin-bottom: 20px; }
+        .upload-btn {
+            padding: 10px 24px; background: var(--green); color: #fff;
+            border: none; border-radius: 8px; cursor: pointer; font-size: 14px; font-weight: 600;
+        }
+        .upload-btn:hover { background: var(--green-hover); }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <a href="index.html" class="logo">小度 · 网盘</a>
+        <a href="index.html" class="back">← 返回首页</a>
+    </div>
+    <main class="container">
+        <div class="storage-bar">
+            <div class="info"><span>💾 已用 3.5 GB / 10 GB</span><span>剩余 6.5 GB</span></div>
+            <div class="bar-bg"><div class="bar-fill"></div></div>
+        </div>
+        <div class="upload-row">
+            <button class="upload-btn">📤 上传文件</button>
+            <button class="upload-btn" style="background:var(--card);color:var(--text);border:1px solid var(--border);">📁 新建文件夹</button>
+        </div>
+        <table class="file-table">
+            <thead>
+                <tr><th>文件名</th><th>大小</th><th>修改时间</th><th>操作</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>📁 工作文档</td><td class="size">—</td><td>2026-06-20</td><td><button class="btn-dl">打开</button></td></tr>
+                <tr><td>📁 学习资料</td><td class="size">—</td><td>2026-06-15</td><td><button class="btn-dl">打开</button></td></tr>
+                <tr><td>📄 简历.pdf</td><td class="size">200 KB</td><td>2026-06-22</td><td><button class="btn-dl">下载</button></td></tr>
+                <tr><td>🖼️ 证件照.png</td><td class="size">1.2 MB</td><td>2026-06-18</td><td><button class="btn-dl">下载</button></td></tr>
+                <tr><td>📊 项目答辩.pptx</td><td class="size">5.8 MB</td><td>2026-06-10</td><td><button class="btn-dl">下载</button></td></tr>
+                <tr><td>🎵 背景音乐.mp3</td><td class="size">3.4 MB</td><td>2026-06-05</td><td><button class="btn-dl">下载</button></td></tr>
+            </tbody>
+        </table>
+    </main>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贴吧 — 小度</title>
+    <style>
+        :root {
+            --bg: #1a1a2e; --card: #16213e; --text: #e0e0e0;
+            --muted: #9ca3af; --green: #10b981; --green-hover: #059669;
+            --border: #2d2d44; --footer-text: #6b7280;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+            background: var(--bg); color: var(--text); min-height: 100vh;
+        }
+        .top-bar {
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 14px 32px; border-bottom: 1px solid var(--border);
+            flex-wrap: wrap; gap: 12px;
+        }
+        .top-bar .logo { font-size: 22px; font-weight: 700; color: var(--green); text-decoration: none; }
+        .top-bar .back { color: var(--muted); text-decoration: none; font-size: 14px; }
+        .top-bar .back:hover { color: var(--green); }
+        .container { max-width: 800px; margin: 0 auto; padding: 24px 16px; }
+        .post-card {
+            background: var(--card); border: 1px solid var(--border);
+            border-radius: 10px; padding: 18px; margin-bottom: 12px;
+            transition: border-color 0.2s; cursor: pointer; display: flex; gap: 14px; align-items: flex-start;
+        }
+        .post-card:hover { border-color: var(--green); }
+        .post-card .avatar {
+            width: 44px; height: 44px; border-radius: 50%; background: var(--border);
+            display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0;
+        }
+        .post-card .body { flex: 1; min-width: 0; }
+        .post-card h3 { font-size: 16px; margin-bottom: 6px; }
+        .post-card p { color: var(--muted); font-size: 13px; line-height: 1.5; }
+        .post-card .stats { margin-top: 8px; font-size: 12px; color: var(--footer-text); display: flex; gap: 16px; }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <a href="index.html" class="logo">小度 · 贴吧</a>
+        <a href="index.html" class="back">← 返回首页</a>
+    </div>
+    <main class="container">
+        <div class="post-card">
+            <div class="avatar">💬</div>
+            <div class="body">
+                <h3>【前端】分享一下我整理的 Vue3 学习路线</h3>
+                <p>从入门到项目实战，包含组合式 API、Pinia、Vue Router 4 等核心内容，适合有一点点 JS 基础的同学~</p>
+                <div class="stats"><span>👍 328</span><span>💬 156</span><span>👁 2.3k</span><span>2 小时前</span></div>
+            </div>
+        </div>
+        <div class="post-card">
+            <div class="avatar">🎮</div>
+            <div class="body">
+                <h3>黑神话悟空：二周目隐藏 BOSS 攻略合集</h3>
+                <p>整理了下目前找到的所有隐藏 BOSS 和触发条件，欢迎大佬们补充！涉及剧透慎入。</p>
+                <div class="stats"><span>👍 892</span><span>💬 421</span><span>👁 8.1k</span><span>5 小时前</span></div>
+            </div>
+        </div>
+        <div class="post-card">
+            <div class="avatar">📺</div>
+            <div class="body">
+                <h3>《凡人修仙传》动画第三季开播讨论楼</h3>
+                <p>韩立终于结丹了！这季画质又提升了，打斗场面真的燃爆。大家来聊聊最新几集的感受~</p>
+                <div class="stats"><span>👍 567</span><span>💬 312</span><span>👁 5.6k</span><span>8 小时前</span></div>
+            </div>
+        </div>
+        <div class="post-card">
+            <div class="avatar">🍜</div>
+            <div class="body">
+                <h3>【美食】分享一下你家乡最地道的早餐</h3>
+                <p>我先来！武汉热干面➕蛋酒，每天早上排队也值得！楼下保持队形~</p>
+                <div class="stats"><span>👍 1024</span><span>💬 689</span><span>👁 12k</span><span>1 天前</span></div>
+            </div>
+        </div>
+        <div class="post-card">
+            <div class="avatar">💻</div>
+            <div class="body">
+                <h3>自学编程 6 个月，拿到第一个 offer 了！</h3>
+                <p>之前完全零基础，跟着网上的路线学了半年，前几天收到了 12k 的前端 offer，来还愿！有问题可以问我~</p>
+                <div class="stats"><span>👍 2048</span><span>💬 967</span><span>👁 23k</span><span>2 天前</span></div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

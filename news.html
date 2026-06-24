@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新闻 — 小度</title>
+    <style>
+        :root {
+            --bg: #1a1a2e; --card: #16213e; --text: #e0e0e0;
+            --muted: #9ca3af; --green: #10b981; --green-hover: #059669;
+            --border: #2d2d44; --footer-text: #6b7280;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+            background: var(--bg); color: var(--text); min-height: 100vh;
+        }
+        .top-bar {
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 14px 32px; border-bottom: 1px solid var(--border);
+            flex-wrap: wrap; gap: 12px;
+        }
+        .top-bar .logo { font-size: 22px; font-weight: 700; color: var(--green); text-decoration: none; }
+        .top-bar .back { color: var(--muted); text-decoration: none; font-size: 14px; }
+        .top-bar .back:hover { color: var(--green); }
+        .container { max-width: 800px; margin: 0 auto; padding: 24px 16px; }
+        .news-card {
+            background: var(--card); border: 1px solid var(--border);
+            border-radius: 10px; padding: 20px; margin-bottom: 14px;
+            transition: border-color 0.2s; cursor: pointer;
+        }
+        .news-card:hover { border-color: var(--green); }
+        .news-card h2 { font-size: 18px; margin-bottom: 8px; color: var(--text); }
+        .news-card p { color: var(--muted); font-size: 14px; line-height: 1.6; }
+        .news-card .meta { margin-top: 10px; font-size: 12px; color: var(--footer-text); display: flex; gap: 16px; }
+        .news-card .tag { background: rgba(16,185,129,0.15); color: var(--green); padding: 2px 8px; border-radius: 4px; font-size: 12px; }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <a href="index.html" class="logo">小度 · 新闻</a>
+        <a href="index.html" class="back">← 返回首页</a>
+    </div>
+    <main class="container">
+        <div class="news-card" onclick="alert('详情页开发中~')">
+            <h2>🚀 DeepSeek 发布新一代大模型，推理能力再创新高</h2>
+            <p>国产大模型 DeepSeek 今日发布最新版本，在数学推理和代码生成任务上表现优异，引发业界广泛关注。</p>
+            <div class="meta"><span>2 小时前</span><span class="tag">AI</span></div>
+        </div>
+        <div class="news-card" onclick="alert('详情页开发中~')">
+            <h2>📱 华为 Mate 80 系列正式发布，搭载全新鸿蒙系统</h2>
+            <p>华为今日举行发布会，Mate 80 系列首次搭载完全自主研发的鸿蒙星河版操作系统，支持卫星通信。</p>
+            <div class="meta"><span>5 小时前</span><span class="tag">科技</span></div>
+        </div>
+        <div class="news-card" onclick="alert('详情页开发中~')">
+            <h2>🏆 中国队在巴黎奥运会再夺三金，金牌榜暂列第一</h2>
+            <p>中国代表团在跳水、乒乓球和举重项目中表现出色，目前以 25 枚金牌位居奖牌榜首位。</p>
+            <div class="meta"><span>8 小时前</span><span class="tag">体育</span></div>
+        </div>
+        <div class="news-card" onclick="alert('详情页开发中~')">
+            <h2>🌍 联合国气候变化大会达成新的减碳协议</h2>
+            <p>经过两周的紧张谈判，各成员国最终就 2035 年碳减排目标达成一致，承诺加速清洁能源转型。</p>
+            <div class="meta"><span>12 小时前</span><span class="tag">国际</span></div>
+        </div>
+        <div class="news-card" onclick="alert('详情页开发中~')">
+            <h2>💻 前端开发趋势：2026 年最受欢迎的框架和技术栈</h2>
+            <p>React 19、Vue 4、Vite 6 持续领跑，WebAssembly 和边缘计算成为新的热门方向。</p>
+            <div class="meta"><span>1 天前</span><span class="tag">编程</span></div>
+        </div>
+    </main>
+</body>
+</html>
